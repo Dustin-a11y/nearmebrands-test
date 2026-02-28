@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Burgers Near Me — Handcrafted, Stacked, Delivered</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <style>
+    .brand-hero { background: linear-gradient(135deg, #e44d26, #8b1a00); }
+    .brand-hero__icon { font-size: 5rem; margin-bottom: 16px; }
+    .brand-hero { min-height: 60vh; display: flex; align-items: center; justify-content: center; text-align: center; color: #fff; }
+    .brand-hero__content { position: relative; z-index: 2; max-width: 600px; padding: 100px 24px 80px; }
+    .brand-hero__content h1 { font-family: 'Playfair Display', serif; font-size: clamp(2.5rem, 6vw, 3.5rem); margin-bottom: 16px; }
+    .brand-hero__content p { color: rgba(255,255,255,0.8); font-size: 1.1rem; margin-bottom: 32px; }
+    .menu-section { padding: 80px 0; }
+    .menu-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; margin-top: 40px; }
+    .menu-item { background: #fff; border-radius: 12px; padding: 28px; border: 1px solid #eee; transition: box-shadow 0.3s; }
+    .menu-item:hover { box-shadow: 0 8px 30px rgba(0,0,0,0.08); }
+    .menu-item h3 { font-size: 1.15rem; margin-bottom: 8px; }
+    .menu-item p { color: #666; font-size: 0.9rem; margin-bottom: 12px; }
+    .menu-item__price { font-weight: 700; color: #e44d26; font-size: 1.1rem; }
+    .order-cta { padding: 80px 0; text-align: center; background: #fef0ec; }
+    .order-cta h2 { font-family: 'Playfair Display', serif; font-size: 2rem; margin-bottom: 16px; }
+    .order-cta p { color: #666; margin-bottom: 24px; }
+    .btn--orange { background: #e44d26; color: #fff; border-color: #e44d26; }
+    .btn--orange:hover { background: #c43d1a; }
+  </style>
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="nav__container">
+      <a href="../index.html" class="nav__brand">
+        <span class="nav__logo" style="background:#e44d26">🍔</span>
+        <span class="nav__name">Burgers Near Me</span>
+      </a>
+      <ul class="nav__menu">
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="../index.html">All Brands</a></li>
+        <li><a href="https://order.online/business/burgers-near-me-long-beach-14580507" class="btn btn--sm btn--orange" target="_blank">Order Now</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="brand-hero">
+    <div class="brand-hero__content">
+      <div class="brand-hero__icon">🍔</div>
+      <h1>Burgers Near Me</h1>
+      <p>Juicy, handcrafted burgers stacked with premium toppings. Classic American done right.</p>
+      <a href="https://order.online/business/burgers-near-me-long-beach-14580507" class="btn btn--orange" target="_blank">Order Now</a>
+    </div>
+  </header>
+
+  <section id="menu" class="menu-section">
+    <div class="container">
+      <p class="section__tag">Our Menu</p>
+      <h2 class="section__title">Stacked & Loaded</h2>
+      <div class="menu-grid">
+        <div class="menu-item">
+          <h3>The Classic</h3>
+          <p>Double smash patty, American cheese, lettuce, tomato, house sauce, brioche bun</p>
+          <span class="menu-item__price">See full menu →</span>
+        </div>
+        <div class="menu-item">
+          <h3>BBQ Bacon Burger</h3>
+          <p>Angus beef, crispy bacon, cheddar, onion rings, smoky BBQ sauce</p>
+          <span class="menu-item__price">See full menu →</span>
+        </div>
+        <div class="menu-item">
+          <h3>Mushroom Swiss</h3>
+          <p>Grilled patty, sautéed mushrooms, melted Swiss, garlic aioli</p>
+          <span class="menu-item__price">See full menu →</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="order-cta">
+    <div class="container">
+      <h2>Burger Time?</h2>
+      <p>Get your burger fix delivered hot and fresh.</p>
+      <a href="https://order.online/business/burgers-near-me-long-beach-14580507" class="btn btn--orange btn--lg" target="_blank">Order on DoorDash</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer__bottom">
+      <p>&copy; 2026 Near Me Brands. <a href="../index.html" style="color:#c8553d">Back to all brands</a></p>
+    </div>
+  </footer>
+
+</body>
+</html>
