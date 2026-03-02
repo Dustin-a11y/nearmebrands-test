@@ -124,6 +124,8 @@ img { max-width: 100%; display: block; }
 .brand-card--breakfast { background: linear-gradient(135deg, #8b6914, #FBC066); }
 .brand-card__icon { font-size: 4.5rem; transition: transform 0.3s; }
 .brand-card:hover .brand-card__icon { transform: scale(1.15); }
+.brand-card__logo { max-height: 160px; width: auto; object-fit: contain; transition: transform 0.3s; position: relative; z-index: 1; }
+.brand-card:hover .brand-card__logo { transform: scale(1.08); }
 .brand-card__overlay {
   position: absolute; inset: 0; background: rgba(0,0,0,0.5);
   display: flex; align-items: center; justify-content: center;
