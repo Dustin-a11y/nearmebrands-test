@@ -3,17 +3,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Exquisite Togo Service Dining - Introducing Near Me Brands</title>
-  <meta name="description" content="Indulge in exquisite dining experiences at restaurants near me with Near Me Brands. Click a brand, explore menus, and savor extraordinary possibilities.">
+  <title>Near Me Brands — Exquisite To-Go Dining</title>
+  <meta name="description" content="Indulge in exquisite dining experiences with Near Me Brands. Multiple restaurant brands, chef-crafted menus, delivered to your door.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Syne+Mono&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
   <link rel="icon" href="https://images.squarespace-cdn.com/content/v1/6780af3c684506635c2d24ff/3967f96e-5d3f-4775-95d7-e368ebd710da/favicon.ico?format=100w">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
   <!-- NAV -->
-  <nav class="nav">
+  <nav class="nav" id="nav">
     <div class="nav__container">
       <a href="/" class="nav__brand">
         <img src="assets/Logo.png" alt="Near Me Brands" class="nav__logo-img">
@@ -22,10 +22,10 @@
         <span></span><span></span>
       </button>
       <ul class="nav__menu">
-        <li><a href="#brands">Our Brands</a></li>
-        <li><a href="#about">About</a></li>
+        <li><a href="#brands">Brands</a></li>
+        <li><a href="#story">Our Story</a></li>
         <li><a href="#locations">Locations</a></li>
-        <li><a href="#contact" class="btn btn--sm">Get In Touch</a></li>
+        <li><a href="mailto:customerservice@nearmebrands.com" class="btn btn--gold btn--sm">Contact</a></li>
       </ul>
     </div>
   </nav>
@@ -33,38 +33,49 @@
   <!-- HERO -->
   <header class="hero">
     <div class="hero__bg">
-      <img src="assets/Tables.png" alt="Restaurant dining" class="hero__bg-img">
+      <img src="assets/Tables.png" alt="Restaurant dining experience" class="hero__bg-img">
     </div>
     <div class="hero__overlay"></div>
     <div class="hero__content">
-      <p class="hero__tag">Exquisite Togo Service Dining</p>
-      <h1 class="hero__title">Something for any <span class="text-gold">Palate</span></h1>
-      <p class="hero__sub">Click a brand below to explore restaurant menus and savor extraordinary possibilities.</p>
-      <div class="hero__actions">
-        <a href="#brands" class="btn btn--primary">Explore Our Brands</a>
-        <a href="#about" class="btn btn--outline">Our Story</a>
-      </div>
+      <div class="hero__badge">Est. Near Me Brands</div>
+      <h1 class="hero__title">Exquisite To-Go<br><em>Service Dining</em></h1>
+      <div class="hero__divider"></div>
+      <p class="hero__sub">Multiple restaurant brands, crafted with the finest ingredients, delivered to your door.</p>
+      <a href="#brands" class="btn btn--gold btn--lg">Explore Our Brands</a>
+    </div>
+    <div class="hero__scroll">
+      <span>Scroll</span>
+      <div class="hero__scroll-line"></div>
     </div>
   </header>
+
+  <!-- TAGLINE STRIP -->
+  <section class="strip">
+    <div class="container">
+      <p class="strip__text">Something for any <em>Palate</em></p>
+    </div>
+  </section>
 
   <!-- BRANDS -->
   <section id="brands" class="brands">
     <div class="container">
-      <p class="section__tag">Our Restaurant Brands</p>
-      <h2 class="section__title"><span class="text-red">Click a brand</span> to explore Restaurant menus</h2>
+      <div class="section-header">
+        <span class="section__tag">Our Brands</span>
+        <h2 class="section__title">Choose Your <em>Craving</em></h2>
+        <p class="section__desc">Each brand is a unique dining experience — crafted by chefs who believe food should be extraordinary, even when it's to-go.</p>
+      </div>
+
       <div class="brands__grid">
 
         <!-- Grain Bowls -->
         <a href="https://order.online/business/grain-bowls-near-me-14521119" target="_blank" class="brand-card">
           <div class="brand-card__img brand-card--grain">
             <img src="assets/grain-bowls-logo.png" alt="Grain Bowls Near Me" class="brand-card__logo">
-            <div class="brand-card__overlay">
-              <span class="brand-card__order">Order Now →</span>
-            </div>
           </div>
           <div class="brand-card__body">
             <h3>Grain Bowls Near Me</h3>
-            <p>Fresh, wholesome bowls packed with superfoods, grains, and bold flavors.</p>
+            <p>Fresh, wholesome bowls packed with superfoods, grains, and bold flavors. Healthy never tasted this good.</p>
+            <span class="brand-card__link">View Menu & Order →</span>
           </div>
         </a>
 
@@ -72,13 +83,11 @@
         <a href="https://order.online/business/bbq-near-me-long-beach-14395097" target="_blank" class="brand-card">
           <div class="brand-card__img brand-card--bbq">
             <img src="assets/bbq-logo.png" alt="BBQ Near Me" class="brand-card__logo">
-            <div class="brand-card__overlay">
-              <span class="brand-card__order">Order Now →</span>
-            </div>
           </div>
           <div class="brand-card__body">
             <h3>BBQ Near Me</h3>
-            <p>Low and slow smoked meats, tangy sauces, and hearty sides delivered fresh.</p>
+            <p>Low and slow smoked meats, tangy sauces, and hearty sides. Real barbecue, real flavor, delivered fresh.</p>
+            <span class="brand-card__link">View Menu & Order →</span>
           </div>
         </a>
 
@@ -86,13 +95,11 @@
         <a href="https://order.online/business/burgers-near-me-long-beach-14580507" target="_blank" class="brand-card">
           <div class="brand-card__img brand-card--burgers">
             <img src="assets/burgers-logo.png" alt="Burgers Near Me" class="brand-card__logo">
-            <div class="brand-card__overlay">
-              <span class="brand-card__order">Order Now →</span>
-            </div>
           </div>
           <div class="brand-card__body">
             <h3>Burgers Near Me</h3>
             <p>Juicy, handcrafted burgers stacked with premium toppings. Classic American done right.</p>
+            <span class="brand-card__link">View Menu & Order →</span>
           </div>
         </a>
 
@@ -100,23 +107,32 @@
     </div>
   </section>
 
-  <!-- ABOUT / ETHOS -->
-  <section id="about" class="about">
-    <div class="container about__grid">
-      <div class="about__text">
-        <p class="section__tag">Our Company Ethos</p>
-        <h2 class="section__title">Where Innovation Meets Classic Flavor</h2>
-        <p>Our heritage in food service is defined by an unwavering dedication to culinary artistry and exceptional guest experiences.</p>
-        <p>Tailored dining solutions, crafted with the finest ingredients, transport you to a world where innovation seamlessly blends with classic flavors. Choose a brand and discover the extraordinary possibilities.</p>
-        <ul class="about__list">
-          <li><span class="text-gold">✦</span> Premium ingredients, always</li>
-          <li><span class="text-gold">✦</span> Chef-crafted menus</li>
-          <li><span class="text-gold">✦</span> Multiple locations</li>
-          <li><span class="text-gold">✦</span> Seamless to-go ordering</li>
-        </ul>
+  <!-- STORY -->
+  <section id="story" class="story">
+    <div class="container story__grid">
+      <div class="story__img-wrap">
+        <img src="assets/supplies.png" alt="Kitchen supplies" class="story__img">
+        <div class="story__img-accent"></div>
       </div>
-      <div class="about__visual">
-        <img src="assets/Logo-footer.png" alt="Near Me Brands Logo" class="about__logo">
+      <div class="story__text">
+        <span class="section__tag">Our Story</span>
+        <h2 class="section__title">Where Innovation Meets <em>Classic Flavor</em></h2>
+        <p class="story__lead">Our heritage in food service is defined by an unwavering dedication to culinary artistry and exceptional guest experiences.</p>
+        <p>Tailored dining solutions, crafted with the finest ingredients, transport you to a world where innovation seamlessly blends with classic flavors.</p>
+        <div class="story__stats">
+          <div class="story__stat">
+            <span class="story__stat-num">3</span>
+            <span class="story__stat-label">Unique Brands</span>
+          </div>
+          <div class="story__stat">
+            <span class="story__stat-num">✦</span>
+            <span class="story__stat-label">Chef Crafted</span>
+          </div>
+          <div class="story__stat">
+            <span class="story__stat-num">✦</span>
+            <span class="story__stat-label">Premium Quality</span>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -124,24 +140,34 @@
   <!-- LOCATIONS -->
   <section id="locations" class="locations">
     <div class="container">
-      <p class="section__tag">Find Us</p>
-      <h2 class="section__title">Multiple Locations, One Standard</h2>
-      <p class="locations__sub">We're expanding. Find a Near Me Brand near you and order today.</p>
+      <div class="section-header">
+        <span class="section__tag">Locations</span>
+        <h2 class="section__title">Find Us <em>Near You</em></h2>
+      </div>
       <div class="locations__grid">
         <div class="location-card">
-          <span class="location-card__pin">📍</span>
+          <div class="location-card__icon">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
           <h4>Long Beach, CA</h4>
           <p>All brands available</p>
+          <a href="#brands" class="location-card__link">Order Now →</a>
         </div>
         <div class="location-card">
-          <span class="location-card__pin">📍</span>
+          <div class="location-card__icon">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
           <h4>Lawndale, CA</h4>
           <p>16711 Hawthorne Blvd</p>
+          <a href="#brands" class="location-card__link">Order Now →</a>
         </div>
-        <div class="location-card">
-          <span class="location-card__pin">📍</span>
-          <h4>More Locations</h4>
-          <p>Expanding soon</p>
+        <div class="location-card location-card--coming">
+          <div class="location-card__icon">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <h4>More Coming Soon</h4>
+          <p>Expanding nationwide</p>
+          <span class="location-card__link location-card__link--muted">Stay Tuned</span>
         </div>
       </div>
     </div>
@@ -150,18 +176,19 @@
   <!-- CTA -->
   <section class="cta">
     <div class="container cta__inner">
-      <h2>Ready to Order?</h2>
+      <span class="section__tag">Ready?</span>
+      <h2>Discover the Extraordinary <em>Possibilities</em></h2>
       <p>Pick a brand, choose your meal, and we'll handle the rest.</p>
-      <a href="#brands" class="btn btn--primary btn--lg">Explore Brands</a>
+      <a href="#brands" class="btn btn--gold btn--lg">Explore Brands</a>
     </div>
   </section>
 
   <!-- FOOTER -->
   <footer class="footer">
-    <div class="container footer__grid">
+    <div class="container footer__top">
       <div class="footer__brand">
         <img src="assets/Logo-footer.png" alt="Near Me Brands" class="footer__logo">
-        <p>Exquisite Togo Service Dining</p>
+        <p>Exquisite To-Go Service Dining</p>
       </div>
       <div class="footer__links">
         <h4>Brands</h4>
@@ -171,20 +198,19 @@
       </div>
       <div class="footer__links">
         <h4>Company</h4>
-        <a href="#about">About</a>
+        <a href="#story">Our Story</a>
         <a href="#locations">Locations</a>
         <a href="mailto:customerservice@nearmebrands.com">Contact</a>
       </div>
       <div class="footer__links">
-        <h4>Connect</h4>
-        <a href="http://instagram.com/squarespace" target="_blank">Instagram</a>
-        <a href="http://facebook.com/squarespace" target="_blank">Facebook</a>
-        <a href="http://twitter.com/squarespace" target="_blank">Twitter</a>
+        <h4>Hours</h4>
+        <p>Wed – Sun</p>
+        <p>11:00 AM – 10:00 PM</p>
       </div>
     </div>
     <div class="container footer__bottom">
       <p>&copy; 2026 Near Me Brands. All rights reserved.</p>
-      <p class="footer__address">16711 Hawthorne Blvd, Lawndale, CA</p>
+      <p>16711 Hawthorne Blvd, Lawndale, CA &nbsp;·&nbsp; <a href="mailto:customerservice@nearmebrands.com">customerservice@nearmebrands.com</a></p>
     </div>
   </footer>
 
