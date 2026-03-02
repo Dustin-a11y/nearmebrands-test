@@ -69,7 +69,7 @@
 .about-philosophy__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 56px; }
 .about-philosophy__icon {
   font-family: 'Cormorant Garamond', serif; font-size: 3.5rem;
-  font-weight: 300; color: rgba(251,192,102,0.1); margin-bottom: 20px; line-height: 1;
+  font-weight: 300; color: rgba(251,192,102,0.3); margin-bottom: 20px; line-height: 1;
 }
 .about-philosophy__item h3 {
   font-size: 1.05rem; font-weight: 700; margin-bottom: 12px;

@@ -79,7 +79,7 @@ em { font-family: 'Cormorant Garamond', serif; font-style: italic; color: #FBC06
 }
 .hero__number {
   font-family: 'Cormorant Garamond', serif; font-size: clamp(6rem, 15vw, 12rem);
-  font-weight: 300; color: rgba(251,192,102,0.06); line-height: 0.8;
+  font-weight: 300; color: rgba(251,192,102,0.15); line-height: 0.8;
   position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
   z-index: -1;
 }
@@ -161,7 +161,7 @@ em { font-family: 'Cormorant Garamond', serif; font-style: italic; color: #FBC06
 .brand:last-child { margin-bottom: 0; }
 .brand__number {
   font-family: 'Cormorant Garamond', serif; font-size: 8rem;
-  font-weight: 300; color: rgba(251,192,102,0.05); line-height: 1;
+  font-weight: 300; color: rgba(251,192,102,0.2); line-height: 1;
   position: absolute; top: -40px; left: -20px;
 }
 .brand__content {
@@ -235,7 +235,7 @@ em { font-family: 'Cormorant Garamond', serif; font-style: italic; color: #FBC06
 .philosophy__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 48px; text-align: left; }
 .philosophy__num {
   font-family: 'Cormorant Garamond', serif; font-size: 2.5rem;
-  font-weight: 300; color: rgba(251,192,102,0.15); display: block; margin-bottom: 12px;
+  font-weight: 300; color: rgba(251,192,102,0.3); display: block; margin-bottom: 12px;
 }
 .philosophy__item h3 {
   font-size: 1rem; font-weight: 700; margin-bottom: 8px;
