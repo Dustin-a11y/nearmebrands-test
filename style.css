@@ -48,7 +48,7 @@ em { font-family: 'Cormorant Garamond', serif; font-style: italic; color: #FFD08
 .nav__center { position: absolute; left: 50%; transform: translateX(-50%); }
 .nav__tagline {
   font-family: 'Space Mono', monospace; font-size: 0.6rem;
-  text-transform: uppercase; letter-spacing: 4px; color: rgba(255,255,255,0.4);
+  text-transform: uppercase; letter-spacing: 4px; color: rgba(255,208,128,0.7);
 }
 .nav__menu { display: flex; gap: 36px; }
 .nav__menu a {
@@ -284,7 +284,7 @@ em { font-family: 'Cormorant Garamond', serif; font-style: italic; color: #FFD08
   gap: 48px;
 }
 .footer__logo { height: 48px; margin-bottom: 12px; opacity: 0.6; }
-.footer__tagline { font-size: 0.8rem; color: rgba(255,255,255,0.2); }
+.footer__tagline { font-size: 0.8rem; color: rgba(255,208,128,0.5); }
 .footer__right { display: flex; gap: 64px; }
 .footer__col { display: flex; flex-direction: column; gap: 10px; }
 .footer__col h4 {
