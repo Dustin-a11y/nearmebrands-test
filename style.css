@@ -1,5 +1,6 @@
 /* ===== NEAR ME BRANDS — Editorial Luxury ===== */
 /* Black & Gold. Cinematic. Magazine-style layout. */
+/* Gold updated: brighter #FFD080 */
 
 *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
 html { scroll-behavior: smooth; }
@@ -14,20 +15,20 @@ body {
 a { text-decoration: none; color: inherit; cursor: none; }
 ul { list-style: none; }
 img { max-width: 100%; display: block; }
-em { font-family: 'Cormorant Garamond', serif; font-style: italic; color: #FBC066; }
+em { font-family: 'Cormorant Garamond', serif; font-style: italic; color: #FFD080; }
 
 /* ===== CURSOR GLOW ===== */
 /* Custom cursor — solid gold dot + ambient glow */
 .cursor-glow {
   position: fixed; width: 300px; height: 300px; border-radius: 50%;
-  background: radial-gradient(circle, rgba(251,192,102,0.10) 0%, rgba(251,192,102,0.03) 40%, transparent 70%);
+  background: radial-gradient(circle, rgba(255,208,128,0.10) 0%, rgba(255,208,128,0.03) 40%, transparent 70%);
   pointer-events: none; z-index: 9998; transform: translate(-50%, -50%);
 }
 .cursor-dot {
   position: fixed; width: 10px; height: 10px; border-radius: 50%;
-  background: #FBC066; pointer-events: none; z-index: 10000;
+  background: #FFD080; pointer-events: none; z-index: 10000;
   transform: translate(-50%, -50%); transition: width 0.2s, height 0.2s;
-  box-shadow: 0 0 12px rgba(251,192,102,0.5), 0 0 4px rgba(251,192,102,0.8);
+  box-shadow: 0 0 12px rgba(255,208,128,0.5), 0 0 4px rgba(255,208,128,0.8);
 }
 .cursor-ring { display: none; }
 @media (hover: none) { .cursor-glow, .cursor-dot { display: none; } body, a { cursor: auto; } }
@@ -79,7 +80,7 @@ em { font-family: 'Cormorant Garamond', serif; font-style: italic; color: #FBC06
 }
 .hero__number {
   font-family: 'Cormorant Garamond', serif; font-size: clamp(6rem, 15vw, 12rem);
-  font-weight: 300; color: rgba(251,192,102,0.15); line-height: 0.8;
+  font-weight: 300; color: rgba(255,208,128,0.15); line-height: 0.8;
   position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
   z-index: -1;
 }
@@ -97,7 +98,7 @@ em { font-family: 'Cormorant Garamond', serif; font-style: italic; color: #FBC06
   font-family: 'Space Mono', monospace; font-size: 0.65rem;
   text-transform: uppercase; letter-spacing: 3px; color: rgba(255,255,255,0.35);
 }
-.hero__dot { color: #FBC066; }
+.hero__dot { color: #FFD080; }
 .hero__cta-wrap {
   position: absolute; bottom: 48px; left: 50%; transform: translateX(-50%); z-index: 3;
 }
@@ -111,7 +112,7 @@ em { font-family: 'Cormorant Garamond', serif; font-style: italic; color: #FBC06
   color: rgba(255,255,255,0.4);
 }
 .hero__cta-arrow {
-  font-size: 1.2rem; color: #FBC066;
+  font-size: 1.2rem; color: #FFD080;
   animation: bounce 2s ease-in-out infinite;
 }
 @keyframes bounce {
@@ -122,7 +123,7 @@ em { font-family: 'Cormorant Garamond', serif; font-style: italic; color: #FBC06
 /* CORNERS */
 .hero__corners { position: absolute; inset: 32px; z-index: 3; pointer-events: none; }
 .corner { position: absolute; width: 40px; height: 40px; }
-.corner::before, .corner::after { content: ''; position: absolute; background: rgba(251,192,102,0.2); }
+.corner::before, .corner::after { content: ''; position: absolute; background: rgba(255,208,128,0.2); }
 .corner--tl { top: 0; left: 0; }
 .corner--tl::before { width: 1px; height: 40px; top: 0; left: 0; }
 .corner--tl::after { width: 40px; height: 1px; top: 0; left: 0; }
@@ -138,7 +139,7 @@ em { font-family: 'Cormorant Garamond', serif; font-style: italic; color: #FBC06
 
 /* ===== MARQUEE ===== */
 .marquee {
-  padding: 20px 0; background: #FBC066; overflow: hidden;
+  padding: 20px 0; background: #FFD080; overflow: hidden;
   border-top: 1px solid rgba(5,5,5,0.1); border-bottom: 1px solid rgba(5,5,5,0.1);
 }
 .marquee__track {
@@ -161,7 +162,7 @@ em { font-family: 'Cormorant Garamond', serif; font-style: italic; color: #FBC06
 .brand:last-child { margin-bottom: 0; }
 .brand__number {
   font-family: 'Cormorant Garamond', serif; font-size: 8rem;
-  font-weight: 300; color: rgba(251,192,102,0.2); line-height: 1;
+  font-weight: 300; color: rgba(255,208,128,0.2); line-height: 1;
   position: absolute; top: -40px; left: -20px;
 }
 .brand__content {
@@ -179,7 +180,7 @@ em { font-family: 'Cormorant Garamond', serif; font-style: italic; color: #FBC06
 .brand__img--burgers { background: linear-gradient(160deg, #2e1a06 0%, #5c3612 40%, #2e1a06 100%); }
 .brand__img-wrap::after {
   content: ''; position: absolute; inset: 0;
-  border: 1px solid rgba(251,192,102,0.08); border-radius: 8px;
+  border: 1px solid rgba(255,208,128,0.08); border-radius: 8px;
 }
 .brand__logo {
   max-width: 65%; max-height: 65%; object-fit: contain;
@@ -205,24 +206,24 @@ em { font-family: 'Cormorant Garamond', serif; font-style: italic; color: #FBC06
 .brand__cta {
   display: inline-flex; align-items: center; gap: 12px;
   font-size: 0.75rem; font-weight: 700; text-transform: uppercase;
-  letter-spacing: 3px; color: #FBC066;
-  padding: 16px 0; border-bottom: 1px solid rgba(251,192,102,0.3);
+  letter-spacing: 3px; color: #FFD080;
+  padding: 16px 0; border-bottom: 1px solid rgba(255,208,128,0.3);
   transition: all 0.35s;
 }
-.brand__cta:hover { letter-spacing: 5px; border-color: #FBC066; }
+.brand__cta:hover { letter-spacing: 5px; border-color: #FFD080; }
 .brand__cta svg { transition: transform 0.35s; }
 .brand__cta:hover svg { transform: translate(4px, -4px); }
 
 /* ===== PHILOSOPHY ===== */
 .philosophy {
   padding: 160px 0; background: #0a0a0a;
-  border-top: 1px solid rgba(251,192,102,0.06);
-  border-bottom: 1px solid rgba(251,192,102,0.06);
+  border-top: 1px solid rgba(255,208,128,0.06);
+  border-bottom: 1px solid rgba(255,208,128,0.06);
 }
 .philosophy__inner { max-width: 900px; margin: 0 auto; text-align: center; }
 .philosophy__tag {
   font-family: 'Space Mono', monospace; font-size: 0.6rem;
-  text-transform: uppercase; letter-spacing: 4px; color: #FBC066;
+  text-transform: uppercase; letter-spacing: 4px; color: #FFD080;
   display: block; margin-bottom: 48px;
 }
 .philosophy__quote {
@@ -235,7 +236,7 @@ em { font-family: 'Cormorant Garamond', serif; font-style: italic; color: #FBC06
 .philosophy__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 48px; text-align: left; }
 .philosophy__num {
   font-family: 'Cormorant Garamond', serif; font-size: 2.5rem;
-  font-weight: 300; color: rgba(251,192,102,0.3); display: block; margin-bottom: 12px;
+  font-weight: 300; color: rgba(255,208,128,0.3); display: block; margin-bottom: 12px;
 }
 .philosophy__item h3 {
   font-size: 1rem; font-weight: 700; margin-bottom: 8px;
@@ -256,23 +257,23 @@ em { font-family: 'Cormorant Garamond', serif; font-style: italic; color: #FBC06
   padding: 32px 0; border-bottom: 1px solid rgba(255,255,255,0.06);
   transition: all 0.35s; gap: 24px;
 }
-.loc:hover { padding-left: 16px; border-color: rgba(251,192,102,0.15); }
+.loc:hover { padding-left: 16px; border-color: rgba(255,208,128,0.15); }
 .loc__city {
   font-size: clamp(1.5rem, 3vw, 2.2rem); font-weight: 800; letter-spacing: -0.5px;
 }
 .loc__state { font-size: 0.8rem; color: rgba(255,255,255,0.3); text-transform: uppercase; letter-spacing: 2px; }
 .loc__status {
   font-family: 'Space Mono', monospace; font-size: 0.65rem;
-  text-transform: uppercase; letter-spacing: 2px; color: #FBC066;
+  text-transform: uppercase; letter-spacing: 2px; color: #FFD080;
 }
 .loc__arrow {
-  font-size: 1.2rem; color: #FBC066;
+  font-size: 1.2rem; color: #FFD080;
   transition: transform 0.35s;
 }
 .loc:hover .loc__arrow { transform: translateX(8px); }
 .loc--soon { opacity: 0.4; cursor: default; }
 .loc--soon:hover { padding-left: 0; }
-.loc--soon .loc__arrow { color: rgba(251,192,102,0.3); }
+.loc--soon .loc__arrow { color: rgba(255,208,128,0.3); }
 .loc--soon:hover .loc__arrow { transform: none; }
 
 /* ===== FOOTER ===== */
@@ -288,10 +289,10 @@ em { font-family: 'Cormorant Garamond', serif; font-style: italic; color: #FBC06
 .footer__col { display: flex; flex-direction: column; gap: 10px; }
 .footer__col h4 {
   font-size: 0.6rem; text-transform: uppercase; letter-spacing: 3px;
-  color: #FBC066; margin-bottom: 4px;
+  color: #FFD080; margin-bottom: 4px;
 }
 .footer__col a, .footer__col p { font-size: 0.8rem; color: rgba(255,255,255,0.25); transition: color 0.2s; }
-.footer__col a:hover { color: #FBC066; }
+.footer__col a:hover { color: #FFD080; }
 .footer__bottom {
   display: flex; justify-content: space-between; padding-top: 24px;
   font-size: 0.7rem; color: rgba(255,255,255,0.15); flex-wrap: wrap; gap: 8px;

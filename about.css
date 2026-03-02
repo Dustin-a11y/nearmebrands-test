@@ -3,10 +3,10 @@
 /* Shared labels */
 .section-label {
   font-family: 'Space Mono', monospace; font-size: 0.6rem;
-  text-transform: uppercase; letter-spacing: 4px; color: #FBC066;
+  text-transform: uppercase; letter-spacing: 4px; color: #FFD080;
   display: block; margin-bottom: 20px;
 }
-.nav__active { color: #FBC066 !important; }
+.nav__active { color: #FFD080 !important; }
 
 /* ===== ABOUT HERO ===== */
 .about-hero {
@@ -22,8 +22,8 @@
 .about-hero__content { position: relative; z-index: 3; }
 .about-hero__tag {
   font-family: 'Space Mono', monospace; font-size: 0.6rem;
-  text-transform: uppercase; letter-spacing: 5px; color: #FBC066;
-  display: inline-block; border: 1px solid rgba(251,192,102,0.3);
+  text-transform: uppercase; letter-spacing: 5px; color: #FFD080;
+  display: inline-block; border: 1px solid rgba(255,208,128,0.3);
   padding: 8px 24px; margin-bottom: 32px;
 }
 .about-hero__title {
@@ -43,7 +43,7 @@
 }
 .about-intro__year {
   font-family: 'Cormorant Garamond', serif; font-size: 2.5rem;
-  font-weight: 300; color: rgba(251,192,102,0.2); line-height: 1.1;
+  font-weight: 300; color: rgba(255,208,128,0.2); line-height: 1.1;
 }
 .about-intro__heading {
   font-family: 'Syne', sans-serif; font-size: clamp(1.8rem, 3vw, 2.5rem);
@@ -54,10 +54,10 @@
   margin-bottom: 28px; font-weight: 500;
 }
 .about-intro__right p { color: rgba(255,255,255,0.4); font-size: 1.05rem; line-height: 1.8; margin-bottom: 20px; }
-.about-intro__right p em { font-style: normal; color: #FBC066; font-family: inherit; }
+.about-intro__right p em { font-style: normal; color: #FFD080; font-family: inherit; }
 
 /* ===== GOLD LINE ===== */
-.gold-line hr { border: none; height: 1px; background: rgba(251,192,102,0.12); }
+.gold-line hr { border: none; height: 1px; background: rgba(255,208,128,0.12); }
 
 /* ===== PHILOSOPHY ===== */
 .about-philosophy { padding: 140px 0; background: #0a0a0a; }
@@ -69,7 +69,7 @@
 .about-philosophy__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 56px; }
 .about-philosophy__icon {
   font-family: 'Cormorant Garamond', serif; font-size: 3.5rem;
-  font-weight: 300; color: rgba(251,192,102,0.3); margin-bottom: 20px; line-height: 1;
+  font-weight: 300; color: rgba(255,208,128,0.3); margin-bottom: 20px; line-height: 1;
 }
 .about-philosophy__item h3 {
   font-size: 1.05rem; font-weight: 700; margin-bottom: 12px;
@@ -90,7 +90,7 @@
   border: 1px solid rgba(255,255,255,0.04);
   transition: border-color 0.35s;
 }
-.about-brands__item:hover { border-color: rgba(251,192,102,0.15); }
+.about-brands__item:hover { border-color: rgba(255,208,128,0.15); }
 .about-brands__img {
   height: 200px; border-radius: 6px; display: flex;
   align-items: center; justify-content: center; margin-bottom: 28px;
@@ -104,15 +104,15 @@
 .about-brands__item p { color: rgba(255,255,255,0.35); font-size: 0.9rem; line-height: 1.8; margin-bottom: 24px; }
 .about-brands__link {
   font-size: 0.7rem; font-weight: 700; text-transform: uppercase;
-  letter-spacing: 2px; color: #FBC066; transition: letter-spacing 0.3s;
+  letter-spacing: 2px; color: #FFD080; transition: letter-spacing 0.3s;
 }
 .about-brands__link:hover { letter-spacing: 4px; }
 
 /* ===== QUOTE ===== */
 .about-quote {
   padding: 120px 0; text-align: center;
-  border-top: 1px solid rgba(251,192,102,0.06);
-  border-bottom: 1px solid rgba(251,192,102,0.06);
+  border-top: 1px solid rgba(255,208,128,0.06);
+  border-bottom: 1px solid rgba(255,208,128,0.06);
   background: #0a0a0a;
 }
 .about-quote blockquote {
@@ -135,7 +135,7 @@
   background: #111; border-radius: 8px; padding: 40px 32px;
   border: 1px solid rgba(255,255,255,0.04); transition: border-color 0.35s;
 }
-.about-locations__card:hover { border-color: rgba(251,192,102,0.15); }
+.about-locations__card:hover { border-color: rgba(255,208,128,0.15); }
 .about-locations__card h3 { font-size: 1.15rem; font-weight: 700; margin-bottom: 8px; }
 .about-locations__card p { color: rgba(255,255,255,0.35); font-size: 0.9rem; margin-bottom: 16px; }
 .about-locations__card--soon { opacity: 0.5; }
@@ -145,7 +145,7 @@
 }
 .about-locations__hours h4 {
   font-family: 'Space Mono', monospace; font-size: 0.6rem;
-  text-transform: uppercase; letter-spacing: 3px; color: #FBC066;
+  text-transform: uppercase; letter-spacing: 3px; color: #FFD080;
   margin-bottom: 8px;
 }
 .about-locations__hours p { color: rgba(255,255,255,0.4); font-size: 1rem; }
