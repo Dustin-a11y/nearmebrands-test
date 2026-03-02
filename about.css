@@ -1,0 +1,172 @@
+/* ===== ABOUT PAGE — Near Me Brands ===== */
+
+/* Shared labels */
+.section-label {
+  font-family: 'Space Mono', monospace; font-size: 0.6rem;
+  text-transform: uppercase; letter-spacing: 4px; color: #FBC066;
+  display: block; margin-bottom: 20px;
+}
+.nav__active { color: #FBC066 !important; }
+
+/* ===== ABOUT HERO ===== */
+.about-hero {
+  height: 70vh; min-height: 500px; display: flex; align-items: center;
+  justify-content: center; position: relative; overflow: hidden; text-align: center;
+}
+.about-hero__bg { position: absolute; inset: -10%; z-index: 0; }
+.about-hero__bg-img { width: 100%; height: 100%; object-fit: cover; }
+.about-hero__overlay {
+  position: absolute; inset: 0; z-index: 1;
+  background: radial-gradient(ellipse at center, rgba(5,5,5,0.5) 0%, rgba(5,5,5,0.9) 100%);
+}
+.about-hero__content { position: relative; z-index: 3; }
+.about-hero__tag {
+  font-family: 'Space Mono', monospace; font-size: 0.6rem;
+  text-transform: uppercase; letter-spacing: 5px; color: #FBC066;
+  display: inline-block; border: 1px solid rgba(251,192,102,0.3);
+  padding: 8px 24px; margin-bottom: 32px;
+}
+.about-hero__title {
+  font-family: 'Syne', sans-serif; font-size: clamp(2.5rem, 6vw, 4.5rem);
+  font-weight: 800; line-height: 1.05; letter-spacing: -1px;
+}
+.about-hero__title em { font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: 1.1em; }
+
+/* ===== INTRO ===== */
+.about-intro { padding: 140px 0; }
+.about-intro__grid { display: grid; grid-template-columns: 1fr 2fr; gap: 80px; align-items: start; }
+.about-intro__left { text-align: right; padding-top: 8px; }
+.about-intro__num {
+  font-family: 'Space Mono', monospace; font-size: 0.6rem;
+  text-transform: uppercase; letter-spacing: 3px; color: rgba(255,255,255,0.25);
+  display: block; margin-bottom: 8px;
+}
+.about-intro__year {
+  font-family: 'Cormorant Garamond', serif; font-size: 2.5rem;
+  font-weight: 300; color: rgba(251,192,102,0.2); line-height: 1.1;
+}
+.about-intro__lead {
+  font-size: 1.4rem; line-height: 1.6; color: rgba(255,255,255,0.8);
+  margin-bottom: 28px; font-weight: 500;
+}
+.about-intro__right p { color: rgba(255,255,255,0.4); font-size: 1.05rem; line-height: 1.8; margin-bottom: 20px; }
+.about-intro__right p em { font-style: normal; color: #FBC066; font-family: inherit; }
+
+/* ===== GOLD LINE ===== */
+.gold-line hr { border: none; height: 1px; background: rgba(251,192,102,0.12); }
+
+/* ===== PHILOSOPHY ===== */
+.about-philosophy { padding: 140px 0; background: #0a0a0a; }
+.about-philosophy__header { margin-bottom: 80px; }
+.about-philosophy__header h2 {
+  font-family: 'Syne', sans-serif; font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 800; line-height: 1.1;
+}
+.about-philosophy__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 56px; }
+.about-philosophy__icon {
+  font-family: 'Cormorant Garamond', serif; font-size: 3.5rem;
+  font-weight: 300; color: rgba(251,192,102,0.1); margin-bottom: 20px; line-height: 1;
+}
+.about-philosophy__item h3 {
+  font-size: 1.05rem; font-weight: 700; margin-bottom: 12px;
+  letter-spacing: 0.3px;
+}
+.about-philosophy__item p { color: rgba(255,255,255,0.35); font-size: 0.9rem; line-height: 1.8; }
+
+/* ===== THE BRANDS ===== */
+.about-brands { padding: 140px 0; }
+.about-brands__header { margin-bottom: 80px; }
+.about-brands__header h2 {
+  font-family: 'Syne', sans-serif; font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 800; line-height: 1.1;
+}
+.about-brands__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
+.about-brands__item {
+  background: #111; border-radius: 8px; padding: 40px 32px;
+  border: 1px solid rgba(255,255,255,0.04);
+  transition: border-color 0.35s;
+}
+.about-brands__item:hover { border-color: rgba(251,192,102,0.15); }
+.about-brands__img {
+  height: 200px; border-radius: 6px; display: flex;
+  align-items: center; justify-content: center; margin-bottom: 28px;
+  overflow: hidden;
+}
+.about-brands__img img { max-height: 140px; object-fit: contain; filter: drop-shadow(0 8px 24px rgba(0,0,0,0.4)); }
+.about-brands__img--grain { background: linear-gradient(160deg, #0a2e06, #1a5c12); }
+.about-brands__img--bbq { background: linear-gradient(160deg, #2e0a06, #5c1a12); }
+.about-brands__img--burgers { background: linear-gradient(160deg, #2e1a06, #5c3612); }
+.about-brands__item h3 { font-size: 1.15rem; font-weight: 700; margin-bottom: 12px; }
+.about-brands__item p { color: rgba(255,255,255,0.35); font-size: 0.9rem; line-height: 1.8; margin-bottom: 24px; }
+.about-brands__link {
+  font-size: 0.7rem; font-weight: 700; text-transform: uppercase;
+  letter-spacing: 2px; color: #FBC066; transition: letter-spacing 0.3s;
+}
+.about-brands__link:hover { letter-spacing: 4px; }
+
+/* ===== QUOTE ===== */
+.about-quote {
+  padding: 120px 0; text-align: center;
+  border-top: 1px solid rgba(251,192,102,0.06);
+  border-bottom: 1px solid rgba(251,192,102,0.06);
+  background: #0a0a0a;
+}
+.about-quote blockquote {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(1.4rem, 3vw, 2.2rem); font-weight: 300;
+  font-style: italic; line-height: 1.6; color: rgba(255,255,255,0.6);
+  max-width: 800px; margin: 0 auto;
+}
+.about-quote em { font-weight: 600; }
+
+/* ===== LOCATIONS ===== */
+.about-locations { padding: 140px 0; }
+.about-locations__header { margin-bottom: 56px; }
+.about-locations__header h2 {
+  font-family: 'Syne', sans-serif; font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 800; line-height: 1.1;
+}
+.about-locations__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-bottom: 48px; }
+.about-locations__card {
+  background: #111; border-radius: 8px; padding: 40px 32px;
+  border: 1px solid rgba(255,255,255,0.04); transition: border-color 0.35s;
+}
+.about-locations__card:hover { border-color: rgba(251,192,102,0.15); }
+.about-locations__card h3 { font-size: 1.15rem; font-weight: 700; margin-bottom: 8px; }
+.about-locations__card p { color: rgba(255,255,255,0.35); font-size: 0.9rem; margin-bottom: 16px; }
+.about-locations__card--soon { opacity: 0.5; }
+.about-locations__hours {
+  text-align: center; padding-top: 32px;
+  border-top: 1px solid rgba(255,255,255,0.04);
+}
+.about-locations__hours h4 {
+  font-family: 'Space Mono', monospace; font-size: 0.6rem;
+  text-transform: uppercase; letter-spacing: 3px; color: #FBC066;
+  margin-bottom: 8px;
+}
+.about-locations__hours p { color: rgba(255,255,255,0.4); font-size: 1rem; }
+
+/* ===== CTA ===== */
+.about-cta {
+  padding: 140px 0; text-align: center;
+  background: linear-gradient(180deg, #0a0a0a, #050505);
+}
+.about-cta h2 {
+  font-family: 'Syne', sans-serif; font-size: clamp(2rem, 5vw, 3.2rem);
+  font-weight: 800; margin-bottom: 16px;
+}
+.about-cta p { color: rgba(255,255,255,0.4); margin-bottom: 40px; font-size: 1rem; }
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 960px) {
+  .about-intro__grid { grid-template-columns: 1fr; gap: 40px; }
+  .about-intro__left { text-align: left; }
+  .about-philosophy__grid { grid-template-columns: 1fr; gap: 40px; }
+  .about-brands__grid { grid-template-columns: 1fr; max-width: 500px; }
+  .about-locations__grid { grid-template-columns: 1fr; max-width: 400px; }
+}
+
+@media (max-width: 768px) {
+  .about-hero { height: 50vh; min-height: 400px; }
+  .about-hero__title { font-size: 2.2rem; }
+}
