@@ -3,9 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Near Me Brands — Exquisite To-Go Dining</title>
+  <title>Exquisite Togo Service Dining - Introducing Near Me Brands</title>
+  <meta name="description" content="Indulge in exquisite dining experiences at restaurants near me with Near Me Brands. Click a brand, explore menus, and savor extraordinary possibilities.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Syne+Mono&display=swap" rel="stylesheet">
+  <link rel="icon" href="https://images.squarespace-cdn.com/content/v1/6780af3c684506635c2d24ff/3967f96e-5d3f-4775-95d7-e368ebd710da/favicon.ico?format=100w">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -14,28 +16,30 @@
   <nav class="nav">
     <div class="nav__container">
       <a href="/" class="nav__brand">
-        <span class="nav__logo">NM</span>
-        <span class="nav__name">Near Me Brands</span>
+        <img src="assets/Logo.png" alt="Near Me Brands" class="nav__logo-img">
       </a>
       <button class="nav__toggle" aria-label="Toggle menu">
-        <span></span><span></span><span></span>
+        <span></span><span></span>
       </button>
       <ul class="nav__menu">
         <li><a href="#brands">Our Brands</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#locations">Locations</a></li>
-        <li><a href="#contact" class="btn btn--sm">Contact Us</a></li>
+        <li><a href="#contact" class="btn btn--sm">Get In Touch</a></li>
       </ul>
     </div>
   </nav>
 
   <!-- HERO -->
   <header class="hero">
+    <div class="hero__bg">
+      <img src="assets/Tables.png" alt="Restaurant dining" class="hero__bg-img">
+    </div>
     <div class="hero__overlay"></div>
     <div class="hero__content">
-      <p class="hero__tag">Exquisite To-Go Dining</p>
-      <h1 class="hero__title">Something for<br><em>Every</em> Palate</h1>
-      <p class="hero__sub">Multiple restaurant brands, crafted with the finest ingredients, delivered to your door.</p>
+      <p class="hero__tag">Exquisite Togo Service Dining</p>
+      <h1 class="hero__title">Something for any <span class="text-gold">Palate</span></h1>
+      <p class="hero__sub">Click a brand below to explore restaurant menus and savor extraordinary possibilities.</p>
       <div class="hero__actions">
         <a href="#brands" class="btn btn--primary">Explore Our Brands</a>
         <a href="#about" class="btn btn--outline">Our Story</a>
@@ -47,42 +51,62 @@
   <section id="brands" class="brands">
     <div class="container">
       <p class="section__tag">Our Restaurant Brands</p>
-      <h2 class="section__title">Choose Your Craving</h2>
+      <h2 class="section__title"><span class="text-red">Click a brand</span> to explore Restaurant menus</h2>
       <div class="brands__grid">
 
         <!-- Grain Bowls -->
-        <a href="grain-bowls/index.html" class="brand-card brand-card--grain">
-          <div class="brand-card__img">
+        <a href="https://order.online/business/grain-bowls-near-me-14521119" target="_blank" class="brand-card">
+          <div class="brand-card__img brand-card--grain">
             <div class="brand-card__icon">🥗</div>
+            <div class="brand-card__overlay">
+              <span class="brand-card__order">Order Now →</span>
+            </div>
           </div>
           <div class="brand-card__body">
             <h3>Grain Bowls Near Me</h3>
-            <p>Fresh, wholesome bowls packed with superfoods, grains, and bold flavors. Healthy never tasted this good.</p>
-            <span class="brand-card__cta">View Menu →</span>
+            <p>Fresh, wholesome bowls packed with superfoods, grains, and bold flavors.</p>
           </div>
         </a>
 
         <!-- BBQ -->
-        <a href="bbq/index.html" class="brand-card brand-card--bbq">
-          <div class="brand-card__img">
+        <a href="https://order.online/business/bbq-near-me-long-beach-14395097" target="_blank" class="brand-card">
+          <div class="brand-card__img brand-card--bbq">
             <div class="brand-card__icon">🍖</div>
+            <div class="brand-card__overlay">
+              <span class="brand-card__order">Order Now →</span>
+            </div>
           </div>
           <div class="brand-card__body">
             <h3>BBQ Near Me</h3>
-            <p>Low and slow smoked meats, tangy sauces, and hearty sides. Real barbecue, real flavor, delivered fresh.</p>
-            <span class="brand-card__cta">View Menu →</span>
+            <p>Low and slow smoked meats, tangy sauces, and hearty sides delivered fresh.</p>
           </div>
         </a>
 
         <!-- Burgers -->
-        <a href="burgers/index.html" class="brand-card brand-card--burgers">
-          <div class="brand-card__img">
+        <a href="https://order.online/business/burgers-near-me-long-beach-14580507" target="_blank" class="brand-card">
+          <div class="brand-card__img brand-card--burgers">
             <div class="brand-card__icon">🍔</div>
+            <div class="brand-card__overlay">
+              <span class="brand-card__order">Order Now →</span>
+            </div>
           </div>
           <div class="brand-card__body">
             <h3>Burgers Near Me</h3>
             <p>Juicy, handcrafted burgers stacked with premium toppings. Classic American done right.</p>
-            <span class="brand-card__cta">View Menu →</span>
+          </div>
+        </a>
+
+        <!-- Breakfast -->
+        <a href="https://order.online/business/breakfast-near-me-long-beach-14395123" target="_blank" class="brand-card">
+          <div class="brand-card__img brand-card--breakfast">
+            <div class="brand-card__icon">🥞</div>
+            <div class="brand-card__overlay">
+              <span class="brand-card__order">Order Now →</span>
+            </div>
+          </div>
+          <div class="brand-card__body">
+            <h3>Breakfast Near Me</h3>
+            <p>Start your morning right with chef-crafted breakfast favorites delivered to your door.</p>
           </div>
         </a>
 
@@ -94,30 +118,19 @@
   <section id="about" class="about">
     <div class="container about__grid">
       <div class="about__text">
-        <p class="section__tag">Our Ethos</p>
-        <h2 class="section__title">Where Innovation Meets<br>Classic Flavor</h2>
+        <p class="section__tag">Our Company Ethos</p>
+        <h2 class="section__title">Where Innovation Meets Classic Flavor</h2>
         <p>Our heritage in food service is defined by an unwavering dedication to culinary artistry and exceptional guest experiences.</p>
-        <p>Tailored dining solutions, crafted with the finest ingredients, transport you to a world where innovation seamlessly blends with classic flavors.</p>
+        <p>Tailored dining solutions, crafted with the finest ingredients, transport you to a world where innovation seamlessly blends with classic flavors. Choose a brand and discover the extraordinary possibilities.</p>
         <ul class="about__list">
-          <li>✦ Premium ingredients, always</li>
-          <li>✦ Chef-crafted menus</li>
-          <li>✦ Multiple locations nationwide</li>
-          <li>✦ Seamless to-go ordering</li>
+          <li><span class="text-gold">✦</span> Premium ingredients, always</li>
+          <li><span class="text-gold">✦</span> Chef-crafted menus</li>
+          <li><span class="text-gold">✦</span> Multiple locations</li>
+          <li><span class="text-gold">✦</span> Seamless to-go ordering</li>
         </ul>
       </div>
       <div class="about__visual">
-        <div class="about__card">
-          <div class="about__stat">3</div>
-          <div class="about__label">Unique Brands</div>
-        </div>
-        <div class="about__card">
-          <div class="about__stat">📍</div>
-          <div class="about__label">Multiple Locations</div>
-        </div>
-        <div class="about__card">
-          <div class="about__stat">⭐</div>
-          <div class="about__label">5-Star Quality</div>
-        </div>
+        <img src="assets/Logo-footer.png" alt="Near Me Brands Logo" class="about__logo">
       </div>
     </div>
   </section>
@@ -127,19 +140,22 @@
     <div class="container">
       <p class="section__tag">Find Us</p>
       <h2 class="section__title">Multiple Locations, One Standard</h2>
-      <p class="locations__sub">We're expanding across the country. Find a Near Me Brand near you and order today.</p>
+      <p class="locations__sub">We're expanding. Find a Near Me Brand near you and order today.</p>
       <div class="locations__grid">
         <div class="location-card">
           <span class="location-card__pin">📍</span>
           <h4>Long Beach, CA</h4>
           <p>All brands available</p>
-          <a href="#brands" class="btn btn--sm btn--primary">Order Now</a>
+        </div>
+        <div class="location-card">
+          <span class="location-card__pin">📍</span>
+          <h4>Lawndale, CA</h4>
+          <p>16711 Hawthorne Blvd</p>
         </div>
         <div class="location-card">
           <span class="location-card__pin">📍</span>
           <h4>More Locations</h4>
-          <p>Coming soon</p>
-          <span class="btn btn--sm btn--ghost">Stay Tuned</span>
+          <p>Expanding soon</p>
         </div>
       </div>
     </div>
@@ -158,24 +174,32 @@
   <footer class="footer">
     <div class="container footer__grid">
       <div class="footer__brand">
-        <span class="nav__logo">NM</span>
-        <p>Near Me Brands — Exquisite To-Go Dining</p>
+        <img src="assets/Logo-footer.png" alt="Near Me Brands" class="footer__logo">
+        <p>Exquisite Togo Service Dining</p>
       </div>
       <div class="footer__links">
         <h4>Brands</h4>
-        <a href="grain-bowls/index.html">Grain Bowls</a>
-        <a href="bbq/index.html">BBQ</a>
-        <a href="burgers/index.html">Burgers</a>
+        <a href="https://order.online/business/grain-bowls-near-me-14521119" target="_blank">Grain Bowls</a>
+        <a href="https://order.online/business/bbq-near-me-long-beach-14395097" target="_blank">BBQ</a>
+        <a href="https://order.online/business/burgers-near-me-long-beach-14580507" target="_blank">Burgers</a>
+        <a href="https://order.online/business/breakfast-near-me-long-beach-14395123" target="_blank">Breakfast</a>
       </div>
       <div class="footer__links">
         <h4>Company</h4>
         <a href="#about">About</a>
         <a href="#locations">Locations</a>
-        <a href="#contact">Contact</a>
+        <a href="mailto:customerservice@nearmebrands.com">Contact</a>
+      </div>
+      <div class="footer__links">
+        <h4>Connect</h4>
+        <a href="http://instagram.com/squarespace" target="_blank">Instagram</a>
+        <a href="http://facebook.com/squarespace" target="_blank">Facebook</a>
+        <a href="http://twitter.com/squarespace" target="_blank">Twitter</a>
       </div>
     </div>
     <div class="container footer__bottom">
       <p>&copy; 2026 Near Me Brands. All rights reserved.</p>
+      <p class="footer__address">16711 Hawthorne Blvd, Lawndale, CA</p>
     </div>
   </footer>
 
