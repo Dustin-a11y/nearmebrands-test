@@ -49,11 +49,15 @@
   font-family: 'Syne', sans-serif; font-size: clamp(1.8rem, 3vw, 2.5rem);
   font-weight: 800; margin-bottom: 24px; color: #fff;
 }
+.about-intro__heading {
+  font-family: 'Syne', sans-serif; font-size: 1.8rem; font-weight: 800;
+  color: #FFD080; margin-bottom: 24px;
+}
 .about-intro__lead {
-  font-size: 1.4rem; line-height: 1.6; color: rgba(255,255,255,0.8);
+  font-size: 1.4rem; line-height: 1.6; color: rgba(255,255,255,0.85);
   margin-bottom: 28px; font-weight: 500;
 }
-.about-intro__right p { color: rgba(255,255,255,0.4); font-size: 1.05rem; line-height: 1.8; margin-bottom: 20px; }
+.about-intro__right p { color: rgba(255,255,255,0.55); font-size: 1.05rem; line-height: 1.8; margin-bottom: 20px; }
 .about-intro__right p em { font-style: normal; color: #FFD080; font-family: inherit; }
 
 /* ===== GOLD LINE ===== */
@@ -73,9 +77,9 @@
 }
 .about-philosophy__item h3 {
   font-size: 1.05rem; font-weight: 700; margin-bottom: 12px;
-  letter-spacing: 0.3px;
+  letter-spacing: 0.3px; color: #FFD080;
 }
-.about-philosophy__item p { color: rgba(255,255,255,0.35); font-size: 0.9rem; line-height: 1.8; }
+.about-philosophy__item p { color: rgba(255,255,255,0.5); font-size: 0.9rem; line-height: 1.8; }
 
 /* ===== THE BRANDS ===== */
 .about-brands { padding: 140px 0; }
@@ -100,8 +104,8 @@
 .about-brands__img--grain { background: linear-gradient(160deg, #0a2e06, #1a5c12); }
 .about-brands__img--bbq { background: linear-gradient(160deg, #2e0a06, #5c1a12); }
 .about-brands__img--burgers { background: linear-gradient(160deg, #2e1a06, #5c3612); }
-.about-brands__item h3 { font-size: 1.15rem; font-weight: 700; margin-bottom: 12px; }
-.about-brands__item p { color: rgba(255,255,255,0.35); font-size: 0.9rem; line-height: 1.8; margin-bottom: 24px; }
+.about-brands__item h3 { font-size: 1.15rem; font-weight: 700; margin-bottom: 12px; color: #FFD080; }
+.about-brands__item p { color: rgba(255,255,255,0.5); font-size: 0.9rem; line-height: 1.8; margin-bottom: 24px; }
 .about-brands__link {
   font-size: 0.7rem; font-weight: 700; text-transform: uppercase;
   letter-spacing: 2px; color: #FFD080; transition: letter-spacing 0.3s;
@@ -136,7 +140,7 @@
   border: 1px solid rgba(255,255,255,0.04); transition: border-color 0.35s;
 }
 .about-locations__card:hover { border-color: rgba(255,208,128,0.15); }
-.about-locations__card h3 { font-size: 1.15rem; font-weight: 700; margin-bottom: 8px; }
+.about-locations__card h3 { font-size: 1.15rem; font-weight: 700; margin-bottom: 8px; color: #FFD080; }
 .about-locations__card p { color: rgba(255,255,255,0.35); font-size: 0.9rem; margin-bottom: 16px; }
 .about-locations__card--soon { opacity: 0.5; }
 .about-locations__hours {
