@@ -1,27 +1,20 @@
-// Custom cursor
+// Custom cursor — solid gold dot + glow
 const glow = document.getElementById('cursorGlow');
 const dot = document.getElementById('cursorDot');
-const ring = document.getElementById('cursorRing');
 
 if (window.matchMedia('(hover: hover)').matches) {
   document.addEventListener('mousemove', e => {
-    // Dot follows instantly
     if (dot) { dot.style.left = e.clientX + 'px'; dot.style.top = e.clientY + 'px'; }
-    // Ring follows with slight lag
-    if (ring) { ring.style.left = e.clientX + 'px'; ring.style.top = e.clientY + 'px'; }
-    // Glow follows smoothly
     if (glow) { glow.style.left = e.clientX + 'px'; glow.style.top = e.clientY + 'px'; }
   });
 
-  // Grow ring on hover over links/buttons
-  document.querySelectorAll('a, button, .brand-card, .loc').forEach(el => {
+  // Grow dot on hover over clickable elements
+  document.querySelectorAll('a, button, .loc').forEach(el => {
     el.addEventListener('mouseenter', () => {
-      if (ring) { ring.style.width = '56px'; ring.style.height = '56px'; ring.style.borderColor = 'rgba(251,192,102,0.8)'; }
-      if (dot) { dot.style.transform = 'translate(-50%, -50%) scale(1.5)'; }
+      if (dot) { dot.style.width = '18px'; dot.style.height = '18px'; }
     });
     el.addEventListener('mouseleave', () => {
-      if (ring) { ring.style.width = '32px'; ring.style.height = '32px'; ring.style.borderColor = 'rgba(251,192,102,0.4)'; }
-      if (dot) { dot.style.transform = 'translate(-50%, -50%) scale(1)'; }
+      if (dot) { dot.style.width = '10px'; dot.style.height = '10px'; }
     });
   });
 }
