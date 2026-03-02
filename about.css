@@ -38,12 +38,12 @@
 .about-intro__left { text-align: right; padding-top: 8px; }
 .about-intro__num {
   font-family: 'Space Mono', monospace; font-size: 0.6rem;
-  text-transform: uppercase; letter-spacing: 3px; color: rgba(255,208,128,0.6);
+  text-transform: uppercase; letter-spacing: 3px; color: #FFD080;
   display: block; margin-bottom: 8px;
 }
 .about-intro__year {
   font-family: 'Cormorant Garamond', serif; font-size: 2.5rem;
-  font-weight: 300; color: rgba(255,208,128,0.5); line-height: 1.1;
+  font-weight: 300; color: #FFD080; line-height: 1.1;
 }
 .about-intro__heading {
   font-family: 'Syne', sans-serif; font-size: clamp(1.8rem, 3vw, 2.5rem);
