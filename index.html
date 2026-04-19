@@ -3,250 +3,131 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Near Me Brands — Exquisite To-Go Dining</title>
-  <meta name="description" content="Multiple restaurant brands, chef-crafted menus, delivered to your door.">
+  <title>Near Me Brands — Coming Soon</title>
+  <meta name="description" content="Something delicious is on the way. Near Me Brands — multiple chef-crafted restaurant concepts, delivered to your door.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;700;800&family=Cormorant+Garamond:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
   <link rel="icon" href="https://images.squarespace-cdn.com/content/v1/6780af3c684506635c2d24ff/3967f96e-5d3f-4775-95d7-e368ebd710da/favicon.ico?format=100w">
-  <link rel="stylesheet" href="style.css">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body {
+      height: 100%;
+      background: #050505;
+      color: #FFD080;
+      font-family: 'Syne', sans-serif;
+      overflow: hidden;
+    }
+    body {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+      position: relative;
+    }
+    /* Subtle gold grain */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background: radial-gradient(circle at 50% 40%, rgba(255, 208, 128, 0.08) 0%, transparent 60%);
+      pointer-events: none;
+    }
+    .wrap {
+      text-align: center;
+      max-width: 640px;
+      position: relative;
+      z-index: 1;
+    }
+    .badge {
+      display: inline-block;
+      font-family: 'Syne', sans-serif;
+      font-size: 0.72rem;
+      letter-spacing: 0.35em;
+      font-weight: 700;
+      padding: 0.6rem 1.2rem;
+      border: 1px solid rgba(255, 208, 128, 0.4);
+      border-radius: 2px;
+      margin-bottom: 3rem;
+      color: #FFD080;
+    }
+    h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-weight: 400;
+      font-size: clamp(2.5rem, 6vw, 4.5rem);
+      line-height: 1.1;
+      margin-bottom: 1.5rem;
+      color: #FFD080;
+    }
+    .brand {
+      font-family: 'Syne', sans-serif;
+      font-weight: 800;
+      font-style: normal;
+      font-size: clamp(1.1rem, 2vw, 1.4rem);
+      letter-spacing: 0.4em;
+      margin-bottom: 2.5rem;
+      color: #FFD080;
+    }
+    p {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(1rem, 1.6vw, 1.15rem);
+      line-height: 1.7;
+      color: rgba(255, 208, 128, 0.75);
+      max-width: 480px;
+      margin: 0 auto 2.5rem auto;
+      font-weight: 300;
+    }
+    .divider {
+      width: 60px;
+      height: 1px;
+      background: rgba(255, 208, 128, 0.5);
+      margin: 0 auto 2rem auto;
+    }
+    .footer {
+      font-family: 'Syne', sans-serif;
+      font-size: 0.7rem;
+      letter-spacing: 0.3em;
+      color: rgba(255, 208, 128, 0.4);
+      position: fixed;
+      bottom: 2rem;
+      left: 50%;
+      transform: translateX(-50%);
+      white-space: nowrap;
+    }
+    .corner {
+      position: fixed;
+      width: 40px;
+      height: 40px;
+      border: 1px solid rgba(255, 208, 128, 0.3);
+    }
+    .corner.tl { top: 2rem; left: 2rem; border-right: none; border-bottom: none; }
+    .corner.tr { top: 2rem; right: 2rem; border-left: none; border-bottom: none; }
+    .corner.bl { bottom: 2rem; left: 2rem; border-right: none; border-top: none; }
+    .corner.br { bottom: 2rem; right: 2rem; border-left: none; border-top: none; }
+    @media (max-width: 600px) {
+      .corner { width: 24px; height: 24px; }
+      .corner.tl, .corner.tr { top: 1rem; }
+      .corner.bl, .corner.br { bottom: 1rem; }
+      .corner.tl, .corner.bl { left: 1rem; }
+      .corner.tr, .corner.br { right: 1rem; }
+      .footer { bottom: 1rem; font-size: 0.6rem; }
+    }
+  </style>
 </head>
 <body>
+  <div class="corner tl"></div>
+  <div class="corner tr"></div>
+  <div class="corner bl"></div>
+  <div class="corner br"></div>
 
-  <!-- CUSTOM CURSOR -->
-  <div class="cursor-glow" id="cursorGlow"></div>
-  <div class="cursor-dot" id="cursorDot"></div>
-  <div class="cursor-ring" id="cursorRing"></div>
-
-  <!-- NAV -->
-  <nav class="nav">
-    <div class="nav__container">
-      <a href="/" class="nav__brand">
-        <img src="assets/gold-pin-transparent.png" alt="Near Me Brands" class="nav__logo-img">
-      </a>
-      <div class="nav__center">
-        <span class="nav__tagline">Exquisite To-Go Dining</span>
-      </div>
-      <button class="nav__toggle" aria-label="Menu">
-        <span></span><span></span>
-      </button>
-      <ul class="nav__menu">
-        <li><a href="#brands">Brands</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="#locations">Find Us</a></li>
-        <li><a href="mailto:customerservice@nearmebrands.com">Contact</a></li>
-      </ul>
-    </div>
-  </nav>
-
-  <!-- HERO — FULL CINEMATIC -->
-  <header class="hero">
-    <div class="hero__bg">
-      <img src="assets/Tables.png" alt="" class="hero__bg-img">
-    </div>
-    <div class="hero__grain"></div>
-    <div class="hero__overlay"></div>
-
-    <div class="hero__content">
-      <div class="hero__number">03</div>
-      <h1 class="hero__title">
-        <span class="hero__line hero__line--1">Three Brands.</span>
-        <span class="hero__line hero__line--2">One <em>Standard.</em></span>
-      </h1>
-      <div class="hero__meta">
-        <span>Long Beach</span>
-        <span class="hero__dot">·</span>
-        <span>Lawndale</span>
-        <span class="hero__dot">·</span>
-        <span>& Beyond</span>
-      </div>
-    </div>
-
-    <div class="hero__cta-wrap">
-      <a href="#brands" class="hero__cta">
-        <span class="hero__cta-text">Discover</span>
-        <span class="hero__cta-arrow">↓</span>
-      </a>
-    </div>
-
-    <div class="hero__corners">
-      <span class="corner corner--tl"></span>
-      <span class="corner corner--tr"></span>
-      <span class="corner corner--bl"></span>
-      <span class="corner corner--br"></span>
-    </div>
-  </header>
-
-  <!-- MARQUEE -->
-  <div class="marquee">
-    <div class="marquee__track">
-      <span>Grain Bowls ✦ BBQ ✦ Burgers ✦ Chef Crafted ✦ Premium Ingredients ✦ To-Go Dining ✦ </span>
-      <span>Grain Bowls ✦ BBQ ✦ Burgers ✦ Chef Crafted ✦ Premium Ingredients ✦ To-Go Dining ✦ </span>
-    </div>
+  <div class="wrap">
+    <div class="badge">UNDER CONSTRUCTION</div>
+    <div class="brand">NEAR ME BRANDS</div>
+    <h1>Something exquisite is on the way.</h1>
+    <div class="divider"></div>
+    <p>We&rsquo;re crafting something new. Multiple chef-driven restaurant concepts, thoughtfully prepared and delivered to your door. Back soon.</p>
   </div>
 
-  <!-- BRANDS — EDITORIAL LAYOUT -->
-  <section id="brands" class="brands">
-    <div class="container">
-
-      <!-- Brand 01 -->
-      <article class="brand" data-brand="01">
-        <div class="brand__number">01</div>
-        <div class="brand__content">
-          <div class="brand__visual">
-            <div class="brand__img-wrap brand__img--grain">
-              <img src="assets/grain-bowls-logo.png" alt="Grain Bowls Near Me" class="brand__logo">
-            </div>
-          </div>
-          <div class="brand__info">
-            <span class="brand__label">Healthy · Fresh · Bold</span>
-            <h2 class="brand__name">Grain Bowls<br><em>Near Me</em></h2>
-            <p>Wholesome bowls packed with superfoods, ancient grains, and flavors that hit different. This isn't diet food — it's food that fuels.</p>
-            <a href="https://order.online/business/grain-bowls-near-me-14521119" target="_blank" class="brand__cta">
-              Order Now
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
-            </a>
-          </div>
-        </div>
-      </article>
-
-      <!-- Brand 02 -->
-      <article class="brand" data-brand="02">
-        <div class="brand__number">02</div>
-        <div class="brand__content brand__content--reverse">
-          <div class="brand__visual">
-            <div class="brand__img-wrap brand__img--bbq">
-              <img src="assets/bbq-logo.png" alt="BBQ Near Me" class="brand__logo">
-            </div>
-          </div>
-          <div class="brand__info">
-            <span class="brand__label">Smoky · Slow · Satisfying</span>
-            <h2 class="brand__name">BBQ<br><em>Near Me</em></h2>
-            <p>Low and slow smoked meats. Tangy sauces. Hearty sides that make you close your eyes. Real barbecue doesn't rush — neither do we.</p>
-            <a href="https://order.online/business/bbq-near-me-long-beach-14395097" target="_blank" class="brand__cta">
-              Order Now
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
-            </a>
-          </div>
-        </div>
-      </article>
-
-      <!-- Brand 03 -->
-      <article class="brand" data-brand="03">
-        <div class="brand__number">03</div>
-        <div class="brand__content">
-          <div class="brand__visual">
-            <div class="brand__img-wrap brand__img--burgers">
-              <img src="assets/burgers-logo.png" alt="Burgers Near Me" class="brand__logo">
-            </div>
-          </div>
-          <div class="brand__info">
-            <span class="brand__label">Juicy · Stacked · Classic</span>
-            <h2 class="brand__name">Burgers<br><em>Near Me</em></h2>
-            <p>Handcrafted burgers stacked with premium toppings. Classic American done right — the kind that makes you forget every other burger.</p>
-            <a href="https://order.online/business/burgers-near-me-long-beach-14580507" target="_blank" class="brand__cta">
-              Order Now
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
-            </a>
-          </div>
-        </div>
-      </article>
-
-    </div>
-  </section>
-
-  <!-- PHILOSOPHY -->
-  <section id="philosophy" class="philosophy">
-    <div class="container">
-      <div class="philosophy__inner">
-        <span class="philosophy__tag">Philosophy</span>
-        <blockquote class="philosophy__quote">
-          "Our heritage in food service is defined by an unwavering dedication to <em>culinary artistry</em> and exceptional guest experiences."
-        </blockquote>
-        <div class="philosophy__grid">
-          <div class="philosophy__item">
-            <span class="philosophy__num">01</span>
-            <h3>Premium Always</h3>
-            <p>The finest ingredients. No shortcuts. No compromises.</p>
-          </div>
-          <div class="philosophy__item">
-            <span class="philosophy__num">02</span>
-            <h3>Chef Crafted</h3>
-            <p>Every menu designed by chefs who eat what they cook.</p>
-          </div>
-          <div class="philosophy__item">
-            <span class="philosophy__num">03</span>
-            <h3>Innovation + Classic</h3>
-            <p>Where bold new flavors meet the comfort of tradition.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- LOCATIONS -->
-  <section id="locations" class="locations">
-    <div class="container">
-      <div class="locations__header">
-        <h2 class="locations__title">Find Us <em>Near You</em></h2>
-      </div>
-      <div class="locations__list">
-        <a href="#brands" class="loc">
-          <span class="loc__city">Long Beach</span>
-          <span class="loc__state">California</span>
-          <span class="loc__status">All Brands</span>
-          <span class="loc__arrow">→</span>
-        </a>
-        <a href="#brands" class="loc">
-          <span class="loc__city">Lawndale</span>
-          <span class="loc__state">California</span>
-          <span class="loc__status">All Brands</span>
-          <span class="loc__arrow">→</span>
-        </a>
-        <div class="loc loc--soon">
-          <span class="loc__city">Expanding</span>
-          <span class="loc__state">Nationwide</span>
-          <span class="loc__status">Coming Soon</span>
-          <span class="loc__arrow">✦</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FOOTER -->
-  <footer class="footer">
-    <div class="container">
-      <div class="footer__main">
-        <div class="footer__left">
-          <img src="assets/gold-pin-transparent.png" alt="Near Me Brands" class="footer__logo">
-          <p class="footer__tagline">Exquisite To-Go Service Dining</p>
-        </div>
-        <div class="footer__right">
-          <div class="footer__col">
-            <h4>Brands</h4>
-            <a href="https://order.online/business/grain-bowls-near-me-14521119" target="_blank">Grain Bowls</a>
-            <a href="https://order.online/business/bbq-near-me-long-beach-14395097" target="_blank">BBQ</a>
-            <a href="https://order.online/business/burgers-near-me-long-beach-14580507" target="_blank">Burgers</a>
-          </div>
-          <div class="footer__col">
-            <h4>Info</h4>
-            <a href="#philosophy">Philosophy</a>
-            <a href="#locations">Locations</a>
-            <a href="mailto:customerservice@nearmebrands.com">Contact</a>
-          </div>
-          <div class="footer__col">
-            <h4>Hours</h4>
-            <p>Wed – Sun</p>
-            <p>11 AM – 10 PM</p>
-          </div>
-        </div>
-      </div>
-      <div class="footer__bottom">
-        <p>&copy; 2026 Near Me Brands</p>
-        <p>16711 Hawthorne Blvd, Lawndale, CA</p>
-      </div>
-    </div>
-  </footer>
-
-  <script src="script.js"></script>
+  <div class="footer">© NEAR ME BRANDS</div>
 </body>
 </html>
